@@ -1,0 +1,15 @@
+{
+  "name": "latihan4",
+  "version": "1.0.0",
+  "description": "ini latihan install menggunakan npm",
+  "license": "ISC",
+  "author": "suwanto",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.8"
+  }
+}
